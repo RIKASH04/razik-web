@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PA College of Engineering - Judge Scoring System</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="Pace-logo.png" alt="PA College Logo" class="nav-logo-img">
+                <span class="nav-logo-text">PA College</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#" class="nav-link active" data-page="home">
+                        <i class="fas fa-home"></i> Home
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link" data-page="about">
+                        <i class="fas fa-info-circle"></i> About Us
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link" data-page="contact">
+                        <i class="fas fa-phone"></i> Contact
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link" data-page="login">
+                        <i class="fas fa-sign-in-alt"></i> Judge Login
+                    </a>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="main-container">
+        <!-- Home Page -->
+        <div class="page-container active" id="home-page">
+            <div class="hero-section">
+                <div class="hero-content">
+                    <div class="hero-logo">
+                        <img src="Pace-logo.png" alt="PA College Logo" class="hero-logo-img">
+                    </div>
+                    <h1 class="hero-title">PA College of Engineering</h1>
+                    <h2 class="hero-subtitle">Judge Scoring System</h2>
+                    <p class="hero-description">
+                        Welcome to our professional digital scoring platform designed for competitions and events.
+                        Experience seamless scoring with real-time results and automated reporting.
+                    </p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary" onclick="navigateToPage('login')">
+                            <i class="fas fa-play"></i> Start Scoring
+                        </button>
+                        <button class="btn btn-secondary" onclick="navigateToPage('about')">
+                            <i class="fas fa-info"></i> Learn More
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="features-section">
+                <div class="container">
+                    <h2 class="section-title">Why Choose Our System?</h2>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-tachometer-alt"></i>
+                            </div>
+                            <h3>Fast & Efficient</h3>
+                            <p>Quick scoring with instant result generation and ranking</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h3>Secure & Reliable</h3>
+                            <p>Password-protected access with data validation and error handling</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <h3>Email Integration</h3>
+                            <p>Automatic result delivery via email with professional formatting</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <h3>Responsive Design</h3>
+                            <p>Works perfectly on all devices - desktop, tablet, and mobile</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- About Us Page -->
+        <div class="page-container" id="about-page">
+            <div class="about-hero">
+                <div class="container">
+                    <h1 class="page-title">About PA College of Engineering</h1>
+                    <p class="page-subtitle">Excellence in Education & Innovation</p>
+                </div>
+            </div>
+            
+            <div class="about-content">
+                <div class="container">
+                    <div class="about-grid">
+                        <div class="about-text">
+                            <h2>Our Institution</h2>
+                            <p>
+                                PA College of Engineering stands as a beacon of academic excellence, 
+                                fostering innovation and nurturing future leaders in technology and engineering.
+                                Our commitment to quality education and holistic development has made us 
+                                a premier institution in the region.
+                            </p>
+                            <p>
+                                We believe in combining traditional values with modern technology, 
+                                creating an environment where students can thrive and achieve their full potential.
+                            </p>
+                            
+                            <div class="stats-grid">
+                                <div class="stat-item">
+                                    <h3>25+</h3>
+                                    <p>Years of Excellence</p>
+                                </div>
+                                <div class="stat-item">
+                                    <h3>5000+</h3>
+                                    <p>Alumni Network</p>
+                                </div>
+                                <div class="stat-item">
+                                    <h3>50+</h3>
+                                    <p>Expert Faculty</p>
+                                </div>
+                                <div class="stat-item">
+                                    <h3>10+</h3>
+                                    <p>Departments</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="about-image">
+                            <img src="Pace-logo.png" alt="PA College" class="about-img">
+                        </div>
+                    </div>
+                    
+                    <div class="mission-vision">
+                        <div class="mission-vision-grid">
+                            <div class="mission-card">
+                                <div class="card-icon">
+                                    <i class="fas fa-bullseye"></i>
+                                </div>
+                                <h3>Our Mission</h3>
+                                <p>
+                                    To provide world-class engineering education that empowers students 
+                                    with knowledge, skills, and values necessary to excel in their chosen fields 
+                                    and contribute meaningfully to society.
+                                </p>
+                            </div>
+                            
+                            <div class="vision-card">
+                                <div class="card-icon">
+                                    <i class="fas fa-eye"></i>
+                                </div>
+                                <h3>Our Vision</h3>
+                                <p>
+                                    To be recognized as a leading institution of higher learning that 
+                                    produces competent engineers and technologists who are globally competitive 
+                                    and socially responsible.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Page -->
+        <div class="page-container" id="contact-page">
+            <div class="contact-hero">
+                <div class="container">
+                    <h1 class="page-title">Contact Us</h1>
+                    <p class="page-subtitle">Get in touch with PA College of Engineering</p>
+                </div>
+            </div>
+            
+            <div class="contact-content">
+                <div class="container">
+                    <div class="contact-grid">
+                        <div class="contact-info">
+                            <h2>Get In Touch</h2>
+                            <p>We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+                            
+                            <div class="contact-details">
+                                <div class="contact-item">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                    </div>
+                                    <div class="contact-text">
+                                        <h4>Address</h4>
+                                        <p>PA College of Engineering<br>
+                                        Mangalore, Karnataka<br>
+                                        India - 575001</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-item">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-phone"></i>
+                                    </div>
+                                    <div class="contact-text">
+                                        <h4>Phone</h4>
+                                        <p>+91 824 123 4567<br>
+                                        +91 824 123 4568</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-item">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-envelope"></i>
+                                    </div>
+                                    <div class="contact-text">
+                                        <h4>Email</h4>
+                                        <p>info@pacollege.edu.in<br>
+                                        admissions@pacollege.edu.in</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-item">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-clock"></i>
+                                    </div>
+                                    <div class="contact-text">
+                                        <h4>Office Hours</h4>
+                                        <p>Monday - Friday: 9:00 AM - 5:00 PM<br>
+                                        Saturday: 9:00 AM - 1:00 PM</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-form-container">
+                            <form class="contact-form" id="contact-form">
+                                <h3>Send us a Message</h3>
+                                
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <input type="text" id="contact-name" placeholder="Your Name" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <input type="email" id="contact-email" placeholder="Your Email" required>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <input type="text" id="contact-subject" placeholder="Subject" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <textarea id="contact-message" placeholder="Your Message" rows="5" required></textarea>
+                                </div>
+                                
+                                <button type="submit" class="btn btn-primary">
+                                    <i class="fas fa-paper-plane"></i> Send Message
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Login Page -->
+        <div class="page-container" id="login-page">
+            <div class="login-container" id="login-container">
+                <div class="login-card">
+                    <div class="login-header">
+                        <div class="login-logo">
+                            <img src="Pace-logo.png" alt="PA College Logo" class="login-logo-img">
+                        </div>
+                        <h1 class="login-title">Judge Login</h1>
+                        <p class="login-subtitle">Access the Scoring System</p>
+                    </div>
+                    
+                    <div class="login-form">
+                        <div class="form-group">
+                            <div class="input-wrapper">
+                                <i class="fas fa-lock input-icon"></i>
+                                <input type="password" id="password" placeholder="Enter Password" required>
+                            </div>
+                            <div class="error-message" id="error-message">
+                                <i class="fas fa-exclamation-triangle"></i>
+                                Incorrect password. Please try again.
+                            </div>
+                        </div>
+                        
+                        <button class="btn btn-login" id="login-btn">
+                            <i class="fas fa-sign-in-alt"></i>
+                            Login to Scoring System
+                        </button>
+                    </div>
+                    
+                    <div class="login-footer">
+                        <p>Authorized personnel only</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scoring Page -->
+        <div class="page-container" id="scoring-page">
+            <div class="scoring-container hidden" id="scoring-container">
+                <div class="scoring-header">
+                    <div class="scoring-nav">
+                        <button class="btn btn-back" onclick="logout()">
+                            <i class="fas fa-arrow-left"></i> Back to Login
+                        </button>
+                        <div class="scoring-logo">
+                            <img id="logo-image" src="Pace-logo.png" alt="Logo" class="logo-image">
+                            <div class="scoring-title">
+                                <h1>Judge Scoring System</h1>
+                                <p>PA College of Engineering</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="scoring-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="age-category">Age Category</label>
+                            <select id="age-category" required>
+                                <option value="" disabled selected>Select Age Category</option>
+                                <option value="Kiddies">Kiddies</option>
+                                <option value="Sub Junior">Sub Junior</option>
+                                <option value="Junior">Junior</option>
+                                <option value="Senior">Senior</option>
+                                <option value="General">General</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="competition-name">Competition Category</label>
+                            <select id="competition-name" required>
+                                <option value="" disabled selected>Select Competition</option>
+                                <!-- Competition options will be populated dynamically -->
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="participant-count">Number of Participants</label>
+                        <div class="input-button-group">
+                            <input type="number" id="participant-count" min="1" max="100" placeholder="Enter Number of Participants" required>
+                            <button class="btn btn-generate" id="generate-btn">
+                                <i class="fas fa-plus"></i> Generate
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div id="participants-container" class="participants-container">
+                        <!-- Participant inputs will be generated here -->
+                    </div>
+                    
+                    <button class="btn btn-submit" id="submit-btn" disabled>
+                        <i class="fas fa-calculator"></i> Calculate Results
+                    </button>
+                </div>
+                
+                <div class="results-container hidden" id="results-container">
+                    <h2>Results Summary</h2>
+                    <div id="results-table-container">
+                        <!-- Results table will be generated here -->
+                    </div>
+                    <div class="buttons-container">
+                        <button class="btn btn-email" id="send-email-btn">
+                            <i class="fas fa-envelope"></i> Send to Email
+                        </button>
+                        <button class="btn btn-new" id="new-scoring-btn">
+                            <i class="fas fa-plus"></i> New Scoring
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Message Modal -->
+    <div class="success-message hidden" id="success-message">
+        <div class="success-content">
+            <div class="success-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h2>Success!</h2>
+            <p>Results have been sent successfully.</p>
+            <button class="btn btn-primary" id="success-ok-btn">OK</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <img src="Pace-logo.png" alt="PA College Logo" class="footer-logo-img">
+                    <span>PA College of Engineering</span>
+                </div>
+                <p>Excellence in Education & Innovation</p>
+            </div>
+            <div class="footer-section">
+                <p>&copy; 2024 PA College of Engineering. All rights reserved.</p>
+                <p>Developed by Hasanul Rikash</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
